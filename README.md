@@ -1,1 +1,3 @@
 # F1-FPV
+
+This is essentially a mini 1/41 scale F1 RC car that I am turning into a FPV car, with a custom wheel made for the existing remote board. I made the wheel wo fit with the mechanism already on the controller, and I couldn't think of a better Idea, so the throttle is just going to be a pulley system connected to what are essentially rip off paddle shifters. And then, I'm going to hot glue the PCB to a desk clamp to keep it stable. For the FPV part, I found a really small security camera on amazon that can stream in 1080p with a wide angle lens on it. It supposedly can run for 2.5hrs on battery, but that remains to be seen.
